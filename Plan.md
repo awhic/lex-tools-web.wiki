@@ -4,3 +4,4 @@
 * Dark mode
 * Definitions / Information on front page
 * Other resources for user
+* Give user option to view source code of particular component/form/etc.
